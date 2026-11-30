@@ -1,0 +1,9 @@
+target/
+.settings/
+.classpath
+.project
+.idea/
+*.log
+.env
+application-local.properties
+.DS_Store

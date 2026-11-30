@@ -1,0 +1,10 @@
+Take REAL screenshots after running the project:
+1. Dashboard with employee records
+2. Add employee form and success message
+3. MySQL SELECT * FROM Employee; output
+4. Prefix report
+5. Experience report
+6. Salary report
+7. Print / Save as PDF report
+8. Postman POST 201 and GET 200 responses
+Do not submit generated or mock screenshots as live execution evidence.
