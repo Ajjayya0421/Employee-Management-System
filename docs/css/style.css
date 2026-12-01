@@ -1,0 +1,13 @@
+:root{--ink:#172b4d;--muted:#667085;--brand:#2457c5;--line:#e8edf4}
+body{background:#f5f7fb;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.app-nav{background:#172b4d}.navbar-brand{letter-spacing:.2px}.hero{background:linear-gradient(120deg,#fff 0%,#eef4ff 100%);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.72rem;letter-spacing:.13em;font-weight:700;color:#2457c5}
+.stat-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 4px 16px rgba(23,43,77,.04);height:100%}
+.stat-card span{display:block;color:var(--muted);font-size:.86rem}.stat-card strong{display:block;font-size:1.55rem;margin-top:6px}
+.card{border-radius:14px}.table thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:#667085;white-space:nowrap}
+.table td{font-size:.92rem}.action-btn{min-width:62px}.empty-state{padding:36px 12px!important;color:var(--muted)}
+@media(max-width:575.98px){.hero .btn-lg{width:100%}.stat-card{padding:14px}.table td,.table th{font-size:.82rem}}
+
+/* Office background with translucent surfaces for readable content. */
+body{background-image:linear-gradient(rgba(13,31,56,.36),rgba(13,31,56,.36)),url("/images/office-background.png");background-size:cover;background-position:center;background-attachment:fixed;min-height:100vh}
+.hero{background:rgba(248,251,255,.94)}.card,.stat-card{background:rgba(255,255,255,.97)}
