@@ -7,3 +7,5 @@ target/
 .env
 application-local.properties
 .DS_Store
+node_modules/
+.netlify/
