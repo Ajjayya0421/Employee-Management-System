@@ -1,0 +1,106 @@
+{
+  "version": "8",
+  "dialect": "postgres",
+  "id": "f9d6e93f-97e4-4d36-b944-194a0c1281b3",
+  "prevIds": [
+    "00000000-0000-0000-0000-000000000000"
+  ],
+  "ddl": [
+    {
+      "isRlsEnabled": false,
+      "name": "employee",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "type": "serial",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "emp_no",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "employee"
+    },
+    {
+      "type": "varchar(100)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "emp_name",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "employee"
+    },
+    {
+      "type": "date",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "doj",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "employee"
+    },
+    {
+      "type": "varchar(10)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "gender",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "employee"
+    },
+    {
+      "type": "numeric(10,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "bsalary",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "employee"
+    },
+    {
+      "columns": [
+        "emp_no"
+      ],
+      "nameExplicit": false,
+      "name": "employee_pkey",
+      "schema": "public",
+      "table": "employee",
+      "entityType": "pks"
+    },
+    {
+      "value": "\"bsalary\" > 0",
+      "name": "chk_employee_salary",
+      "entityType": "checks",
+      "schema": "public",
+      "table": "employee"
+    },
+    {
+      "value": "\"gender\" IN ('Male', 'Female', 'Other')",
+      "name": "chk_employee_gender",
+      "entityType": "checks",
+      "schema": "public",
+      "table": "employee"
+    }
+  ],
+  "renames": []
+}
