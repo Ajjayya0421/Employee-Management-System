@@ -1,16 +1,30 @@
-op1:https://github.com/user-attachments/assets/53da8441-4f6f-447d-8d49-274665f164db
+## 📸 1. Employee Management Dashboard
 
-op2:https://github.com/user-attachments/assets/6141810e-9ffb-4e75-808a-82fb359024ff
-
-op3:https://github.com/user-attachments/assets/df9ccb71-650c-4899-a88f-5d5a07706268
-
-op4:https://github.com/user-attachments/assets/06016870-60cb-4429-83da-ba4a3a770733
-
-op5:https://github.com/user-attachments/assets/8d0eedf1-f80f-42f7-b7e8-2f862d777c39
-
-op6:https://github.com/user-attachments/assets/db6a5701-35c3-43ad-b377-943ecdd89e62
+![Employee Management Dashboard](screenshots/01-dashboard.png)
 
 
+## 2. Add Employee Form
+
+![Add Employee Form](screenshots/02-add-employee.png)
+
+
+## 3. Employee Directory
+
+![Employee Directory](screenshots/03-employee-list.png)
+
+
+## 4. Reports and Filters
+
+![Reports and Filters](screenshots/04-reports.png)
 
 
 
+## 5. MySQL Database Table
+
+![MySQL Database Table](screenshots/05-mysql-table.png)
+
+
+
+## 6. Postman REST API Response
+
+![Postman API Response](screenshots/06-postmanresponse.png)
